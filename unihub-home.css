@@ -1,0 +1,522 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: #007BFF; /* Navbar background color */
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Add shadow to navbar */
+}
+
+.navbar h1 {
+    margin: 0;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar ul li {
+    margin: 0 15px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.auth-buttons {
+    display: flex;
+}
+
+.auth-buttons button {
+    margin-left: 10px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Add shadow to buttons */
+    transition: box-shadow 0.3s; /* Smooth transition for shadow */
+}
+
+.auth-buttons #nav-signup {
+    background-color: #28A745; /* Green for Sign Up */
+    color: white;
+}
+
+.auth-buttons #nav-login {
+    background-color: #fa3ca8; /* Light pink for Log In */
+    color: white;
+}
+
+.auth-buttons button:hover {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); /* Darker shadow on hover */
+}
+
+#profileMenu button:focus {
+  outline: none;
+}
+
+
+main {
+    text-align: center;
+    padding: 50px;
+}
+
+h2 {
+    margin-top: 20px;
+}
+
+.overview {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center align items horizontally */
+    justify-content: center; /* Center align items vertically */
+    height: calc(100vh - 60px); /* Full viewport height minus the height of the navbar */
+    text-align: center; /* Center text within the overview */
+    background-image: url("https://img.freepik.com/free-vector/gradient-international-day-education-background_23-2151120677.jpg?t=st=1731692845~exp=1731696445~hmac=a48ef6a7aacb56218aa0b3ae7a5b5dadc6f55ec5ce73bf0fcd86c41821680871&w=996"); /* Set your image URL here */
+    background-size: cover;
+    position: relative; /* Ensure it's positioned relative to the viewport */
+}
+
+.overview h2 {
+    margin: 0; /* Remove default margin */
+    font-size: 100px; /* Adjust font size */
+    color: #fcba03;
+}
+
+.overview p {
+    margin-top: 10px; /* Space between title and tagline */
+    font-size: 25px; /* Adjust font size for tagline */
+    color: #48fa78; /* Optional: change color for tagline */
+    font-family: "sans-serif";
+}
+.joining-motivation {
+    font-family: Times New Roman;
+    font-style: italic;
+}
+
+.home-buttons-big button {
+    background-color: #007BFF; /* Blue background color */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Add shadow to buttons */
+    transition: box-shadow 0.3s; /* Smooth transition for shadow */
+}
+
+.home-buttons-big button:hover {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); /* Darker shadow on hover */
+}
+
+/* Add more specific styles for big-signup and big-login buttons */
+.big-signup {
+    margin-right: 10px;
+}
+
+.big-login {
+    margin-left: 10px;
+}
+
+
+/*LOGIN PAGE STYLING*/
+:root {
+    --navbar-height: 60px; /* Adjust this value based on your navbar's height */
+}
+#sectionHome{
+    display: block;
+    background-size: cover; /* This will cover the entire section */
+    background-position: center; /* Center the background image */
+    height: calc(100vh - var(--navbar-height)); /* Full height minus navbar height */
+
+
+}
+
+#sectionLogIn {
+    display: none; /* Initially hidden */
+    position: fixed; /* Keep it fixed */
+    top: var(--navbar-height); /* Start below the navbar */
+    left: 0; /* Align to the left of the viewport */
+    width: 100%; /* Full width */
+    height: calc(100vh - var(--navbar-height)); /* Full height minus navbar height */
+    background-color: #f0f8ff; /* Light blue background with slight transparency */
+    z-index: 1000; /* Ensure it appears above other content */
+    justify-content: center; /* Center content horizontally */
+    align-items: center; /* Center content vertically */
+    display: flex; /* Use flexbox for centering */
+}
+
+.login-form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px; /* Add padding for spacing */
+    background-color: white; /* White background */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow effect for depth */
+    width: 100%; /* Full width */
+    max-width: 400px; /* Limit maximum width */
+    margin: 20px auto; /* Center the container with margin */
+}
+
+h2 {
+    margin-bottom: 20px; /* Space below the heading */
+    color: #333; /* Darker color for the heading */
+}
+
+.form-group {
+    margin: 10px 0; /* Space between form groups */
+    width: 100%; /* Full width */
+}
+
+label {
+    display: block;
+    margin-bottom: 5px; /* Space below label */
+    font-weight: bold; /* Bold label */
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%; /* Full width */
+    padding: 10px; /* Padding inside input */
+    border: 1px solid #ccc; /* Light border */
+    border-radius: 5px; /* Rounded corners for input */
+}
+
+button {
+    background-color: #007BFF; /* Blue background */
+    color: white; /* White text */
+    padding: 10px 15px; /* Padding for button */
+    border: none; /* No border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth transition */
+}
+
+button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+p {
+    margin-top: 10px; /* Space above paragraph */
+    color: #555; /* Gray color for text */
+}
+.form-group button {
+    margin-right: 10px; /* Space between buttons */
+}
+
+/* Styles for the Back button with class login-back-Button */
+.login-back-Button {
+    background-color: #6c757d; /* Gray background color */
+    color: white; /* White text color */
+    padding: 10px 15px; /* Padding for the button */
+    border: none; /* No border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth transition */
+}
+
+.login-back-Button:hover {
+    background-color: #5a6268; /* Darker gray on hover */
+}
+
+#login-back-Button{
+    background-color: #6c757d; /* Gray background color */
+    color: white; /* White text color */
+    padding: 10px 15px; /* Padding for the button */
+    border: none; /* No border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth transition */
+}
+#login-back-Button:hover {
+    background-color: #5a6268; /* Darker gray on hover */
+}
+
+/*ABOUT SECTION STYLING*/
+
+#sectionAbout {
+    padding: 50px 20px; /* Add padding for spacing */
+    background-color: #f9f9f9; /* Light background color */
+    text-align: center; /* Center text */
+}
+
+.about-container {
+    max-width: 800px; /* Limit maximum width */
+    margin: 0 auto; /* Center the container */
+    background-color: white; /* White background for the content */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    padding: 30px; /* Padding inside the container */
+}
+
+.about-container h2 {
+    color: #007BFF; /* Blue color for main heading */
+    margin-bottom: 20px; /* Space below heading */
+}
+
+.about-container h3 {
+    color: #333; /* Darker color for subheadings */
+    margin-top: 20px; /* Space above subheadings */
+}
+
+.about-container p {
+    color: #555; /* Gray color for text */
+    line-height: 1.6; /* Increase line height for readability */
+    margin: 10px 0; /* Space above and below paragraphs */
+}
+
+.about-container span {
+    color: #007BFF; /* Link color */
+    text-decoration: none; /* Remove underline */
+}
+
+.about-container span:hover {
+    text-decoration: underline; /* Underline on hover */
+}
+
+/* SIGN UP SECTION STYLING */
+/* Sign Up Section Styling */
+#sectionSignUp {
+    padding: 50px 20px; /* Add padding for spacing */
+    background-color: #f9f9f9; /* Light background color */
+    text-align: center; /* Center text */
+}
+
+.signup-container {
+    max-width: 400px; /* Limit maximum width */
+    margin: 0 auto; /* Center the container */
+    background-color: white; /* White background for the content */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    padding: 30px; /* Padding inside the container */
+}
+
+.signup-container h3 {
+    color: #007BFF; /* Blue color for the title */
+    margin-bottom: 20px; /* Space below title */
+}
+
+.form-group {
+    margin-bottom: 15px; /* Space between form groups */
+}
+
+label {
+    display: block; /* Block display for labels */
+    margin-bottom: 5px; /* Space below label */
+    font-weight: bold; /* Bold label */
+    color: #333; /* Dark color for labels */
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+    width: 100%; /* Full width */
+    padding: 10px; /* Padding inside input */
+    border: 1px solid #ccc; /* Light border */
+    border-radius: 5px; /* Rounded corners for input */
+    font-size: 16px; /* Font size */
+    box-sizing: border-box; /* Include padding and border in element's total width and height */
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+select:focus {
+    border-color: #007BFF; /* Blue border on focus */
+    outline: none; /* Remove default outline */
+}
+
+.signup-button {
+    padding: 10px; /* Padding for the button */
+    background-color: #007BFF; /* Blue background */
+    color: white; /* White text */
+    border: none; /* No border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Font size */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s ease; /* Smooth transition */
+    width: 100%; /* Full width for button */
+}
+
+.signup-button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+.signup-back-Button {
+    background-color: #6c757d; /* Gray background color */
+    color: white; /* White text color */
+    padding: 10px 15px; /* Padding for the button */
+    border: none; /* No border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth transition */
+}
+
+/* CONTACT SECTION STYLING*/
+#sectionContact {
+    text-align: center; /* Center text */
+    padding: 50px 20px; /* Add padding for spacing */
+    background-color: #f9f9f9; /* Light background color */
+    height: calc(100vh - var(--navbar-height));
+}
+
+.contact-container {
+    max-width: 600px; /* Limit maximum width */
+    margin: 0 auto; /* Center the container */
+    background-color: white; /* White background for the content */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    padding: 30px; /* Padding inside the container */
+}
+
+.contact-title {
+    color: #007BFF; /* Blue color for the title */
+    margin-bottom: 20px; /* Space below title */
+}
+
+.contact-description {
+    color: #555; /* Gray color for text */
+    margin-bottom: 30px; /* Space below description */
+}
+
+.social-media-handles-container {
+    display: flex; /* Use flexbox for alignment */
+    justify-content: center; /* Center align icons */
+    gap: 20px; /* Space between icons */
+}
+
+.social-icon {
+    font-size: 40px; /* Increase icon size */
+    color: #007BFF; /* Default color for icons */
+    transition: color 0.3s; /* Smooth transition for color change */
+}
+
+.social-icon:hover {
+    color: #FF7F50; /* Change color on hover */
+}
+
+/*CLUBS SECTION STYLING*/
+
+#sectionClubs {
+    height: calc(100vh - var(--navbar-height)); /* Full height minus navbar height */
+    background-color: white; /* Light gray background color */
+    display: flex; /* Optional: if you want to center content inside */
+    justify-content: center; /* Optional: center content horizontally */
+    align-items: center; /* Optional: center content vertically */
+    
+}
+
+.main-clubs-heading {
+    background-color: #007BFF; /* Blue background for the heading section */
+    color: white; /* White text color for contrast */
+    text-align: center; /* Center align text */
+    padding: 40px 20px; /* Add padding for spacing */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow effect for depth */ 
+    margin-top: 20px;/* Margin around the heading section */
+}
+
+.main-clubs-heading h1 {
+    font-size: 48px; /* Font size for the main heading */
+    margin: 0; /* Remove default margin */
+}
+
+.main-clubs-heading p {
+    font-size: 24px; /* Font size for the paragraph */
+    margin: 10px 0 0; /* Space above the paragraph, no margin below */
+    color: #f0f8ff; /* Light color for the paragraph for contrast */
+}
+
+.clubs-cards-container{
+    display: grid; /* Enable grid layout */
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Create responsive columns */
+    gap: 20px; /* Space between cards */
+    padding: 20px; /* Optional: Add padding around the container */
+
+}
+
+.club-card{
+    background-color: #f0f0f0; /* Card background color */
+    height: 280px; /* Fixed height for cards */
+    border-radius: 20px; /* Rounded corners */
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5); /* Shadow effect for depth */
+    display: flex; /* Enable flexbox for card content */
+    flex-direction: column; /* Stack content vertically */
+    align-items: center; /* Center align items horizontally */
+    justify-content: center; /* Center align items vertically */
+}
+
+.club-card-image-container{
+    background-size: cover;
+    height: 200px;
+    width: 200px;
+    border-radius: 20px;
+}
+
+.club-card a{
+    text-decoration: none;
+    color: red;
+}
+
+.club-name{
+    font-size: 25px;
+    text-align: center;
+    color: black;
+    font-weight: bold;
+}
+
+
+
+.gfg{
+
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYXCZg0hFzIT4yZ4Hiw2jqTlWPdl6KFd5Drw&s");
+}
+
+.codechef{
+    background-image: url("https://media.licdn.com/dms/image/v2/C4D0BAQHvxe7hIeCPRQ/company-logo_200_200/company-logo_200_200/0/1630574856372?e=2147483647&v=beta&t=a0xZ_gBWCoALvKLKHOt1TA-qlT3NdDRW5Kbt5X67Ot8");
+}
+
+.gdsc{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXFMwQ9DJHWusz5tpP1y3Un4nxRm4AmguU6g&s");
+}
+
+.cloudcomputingClub{
+    background-image: url("https://media.licdn.com/dms/image/v2/D4E0BAQEqwatgfmbsmA/company-logo_200_200/company-logo_200_200/0/1714978234589/aws_cloud_clubs_at_ggsipu_logo?e=2147483647&v=beta&t=8hBR3U-Z3UmJmB7ipfzf_iiN9sFtLt2ZuY7UyT3yt1A");
+}
+
+.adventureClub{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZn4030M8-fXSMdyHDmI3qDIcedoSQ-QRNsQ&s");
+}
+
+.IICclub{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmufH6nQ0BuHNRsDxeVmL2YVkcP_olxP65jA&s");
+}
+
+.ErcmsClub{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8OrO8VI5JkwhdusCy_VHEX4ox_JD55SeSgA&s");
+}
+
+.MlscClub{
+    background-image: url("https://media.licdn.com/dms/image/v2/D4E0BAQHWY93ZRG45Fw/company-logo_200_200/company-logo_200_200/0/1709297321468/mlsc_mitadtuni_logo?e=2147483647&v=beta&t=lUaVIdGvz8i0AY4vS-Zv4GS9ZCngmTRyXeWpxeSkLvo");
+}
+.cyberShakti{
+    background-image: url("https://media.licdn.com/dms/image/v2/D4E0BAQEG7ABPHiwsGw/company-logo_200_200/company-logo_200_200/0/1711281539550/cyber_shakti_logo?e=2147483647&v=beta&t=MG7x8diFaq-mWDG9lzB14SK1bIK2wM8E3VI-5_7i3CU");
+}
+
+.MITCBCclub{
+    background-image: url("https://media.licdn.com/dms/image/v2/C4D0BAQHZORHQAg4h7g/company-logo_200_200/company-logo_200_200/0/1662491357963?e=2147483647&v=beta&t=V4i56WqiFK9XejECX7HI7kYc1_hTs8fWm5QTFJZUbI4");
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>College Club – Events & Hiring Panel</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen p-6">
+  <div class="max-w-4xl mx-auto bg-white shadow-lg rounded-lg p-6">
+    <h1 class="text-2xl font-bold mb-4 text-center">Welcome to GDSC</h1>
+
+    <!-- Tabs -->
+    <div class="flex flex-wrap justify-center gap-4 mb-6">
+      <button onclick="filterPanel('upcoming')" class="tab-btn px-4 py-2 bg-blue-500 text-white rounded">Upcoming</button>
+      <button onclick="filterPanel('live')"     class="tab-btn px-4 py-2 bg-green-500 text-white rounded">Live</button>
+      <button onclick="filterPanel('past')"     class="tab-btn px-4 py-2 bg-gray-500 text-white rounded">Past</button>
+      <button onclick="filterPanel('hiring')"   class="tab-btn px-4 py-2 bg-yellow-500 text-white rounded">Hiring</button>
+    </div>
+
+    <!-- Dynamic Content -->
+    <div id="panelContainer" class="space-y-4"></div>
+  </div>
+
+  <script>
+    /* ---------- SAMPLE DATA ---------- */
+    // Events
+    const events = [
+      { id: 1, name: "Tech Talk",        date: "2025-05-20T15:00:00", seatsLeft: 12, type: "upcoming" },
+      { id: 2, name: "AI Workshop",      date: "2025-05-14T10:00:00", seatsLeft: 0,  type: "live" },
+      { id: 3, name: "Coding Hackathon", date: "2025-04-01T09:00:00", seatsLeft: 0,  type: "past" },
+      { id: 4, name: "Design Meetup",    date: "2025-06-05T18:00:00", seatsLeft: 5,  type: "upcoming" },
+      { id: 5, name: "Uddan 2.0",    date: "2025-06-05T18:00:00", seatsLeft: 5,  type: "upcoming" },
+    ];
+
+    // Open club positions (Hiring)
+    const positions = [
+      { id: 101, role: "President",   description: "Head"},
+    { id: 102, role: "Vice-president",   description: "Vice-Head"},
+      { id: 103, role: "Treasurer",        description: "Manage club finances & budgeting"},
+      { id: 104, role: "Marketing Lead",   description: "Oversee social-media promotions"},
+      { id: 105, role: "Logistics Head",   description: "Coordinate venues & equipment"},
+      { id: 106, role: "Secratary",   description: "Core management"},
+    ];
+
+    /* ---------- RENDER FUNCTION ---------- */
+    function filterPanel(type) {
+      const container = document.getElementById("panelContainer");
+      container.innerHTML = "";  // Clear old content
+
+      if (type === "hiring") {
+        // Render hiring cards
+        if (positions.length === 0) {
+          container.innerHTML = `<p class="text-center text-gray-600">No open positions right now.</p>`;
+          return;
+        }
+        positions.forEach(pos => {
+          const card = document.createElement("div");
+          card.className = "bg-white border p-4 rounded shadow";
+
+          card.innerHTML = `
+            <h2 class="text-xl font-semibold">${pos.role}</h2>
+            <p class="text-gray-600 mb-1">${pos.description}</p>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdsOCXoDSmT1-ashkb1GCY8MfKU8zWcslQDJ1PD1VxPwYyJIQ/viewform?usp=header" target="_blank">
+            <button class="mt-2 px-4 py-2 bg-yellow-600 text-white rounded hover:bg-yellow-700"
+                    >
+              Apply
+            </button>
+            </a>
+          `;
+          container.appendChild(card);
+        });
+      } else {
+        // Render event cards
+        const filtered = events.filter(e => e.type === type);
+        if (filtered.length === 0) {
+          container.innerHTML = `<p class="text-center text-gray-600">No ${type} events available.</p>`;
+          return;
+        }
+        filtered.forEach(event => {
+          const card = document.createElement("div");
+          card.className = "bg-white border p-4 rounded shadow";
+
+          card.innerHTML = `
+            <h2 class="text-xl font-semibold">${event.name}</h2>
+            <p class="text-gray-600">Date: ${new Date(event.date).toLocaleString()}</p>
+            <p class="text-gray-700">Seats Left: <strong>${event.seatsLeft}</strong></p>
+            ${event.type !== "past" ? `
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfsU_dLTOoFRXHFKKj-cRX3j0PIVKNu1dGWMM7bbMbRJcj0_g/viewform?usp=header" target="_blank">
+              <button class="mt-2 px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700">
+                Register
+              </button> </a>`: ""
+            }
+          `;
+          container.appendChild(card);
+        });
+      }
+    }
+
+    /* ---------- ACTION HANDLERS ---------- */
+    function registerForEvent(eventId) {
+      alert(`(Demo) You clicked Register for event ID ${eventId}.`);
+      // TODO: connect to backend / database here
+    }
+
+    function applyForPosition(positionId) {
+      alert(`(Demo) You clicked Apply for position ID ${positionId}.`);
+      // TODO: connect to backend / database here
+    }
+
+    // Default view
+    filterPanel('upcoming');
+  </script>
+</body>
+</html>

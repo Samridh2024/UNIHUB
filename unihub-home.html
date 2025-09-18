@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UniHub</title>
+  <link rel="stylesheet" href="unihub-home.css" />
+  <script src="https://kit.fontawesome.com/90dcc0b4c9.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div class="navbar">
+        <h1>UniHub</h1>
+        <ul>
+          <li><a id="nav-home" href="#home">Home</a></li>
+          <li><a id="nav-about" href="#about">About</a></li>
+          <li><a id="nav-clubs" href="#clubs">Clubs</a></li>
+          <li><a id="nav-contact" href="#contact">Contact</a></li>
+          <li><a id="nav-visuals" href="https://shorturl.at/zIflz" target="_blank">Get-visuals</a></li>
+        </ul>
+        <div class="auth-buttons">
+          <button id="nav-signup">Sign Up</button>
+          <button id="nav-login">Log In</button>
+          <div id="profileMenu" style="display:none; position: relative;">
+  <button id="profileBtn" style="
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: white;
+    position: relative;
+  ">
+    <i class="fa-solid fa-user-circle"></i>
+  </button>
+  <div id="logoutDropdown" style="
+  display: none;
+  position: absolute;
+  right: 0;
+  background: white;
+  color: black;
+  border: 1px solid #ddd;
+  padding: 5px 10px;
+  margin-top: 5px;
+  min-width: 120px;
+  text-align: center;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+">
+  <div id="viewProfileBtn" style="padding: 5px 0; cursor: pointer; border-bottom: 1px solid #ccc;">
+    View Profile
+  </div>
+  <div id="logoutBtn" style="padding-top: 5px; cursor: pointer;">
+    Logout
+  </div>
+</div>
+
+</div>
+
+        </div>
+        
+      </div>
+    </nav>
+  </div>
+
+  <div id="sectionHome">
+    <div class="overview">
+      <h2>UniHub</h2>
+      <p>Unite. Explore. Thrive.</p>
+      <div class="joining-motivation">
+        <p>Join our community today and unlock exclusive features that will enhance your experience</p>
+        <p>Log in or sign up now to get started!</p>
+      </div>
+      <div class="home-buttons-big">
+        <button id="home-page-signup" class="big-signup">Sign Up</button>
+        <button id="home-page-login" class="big-login">Log In</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="sectionLogIn">
+    <div class="login-form-container">
+      <h2>Log In</h2>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="login-email">Email:</label>
+          <input type="email" id="login-email" name="login-email" required />
+        </div>
+        <div class="form-group">
+          <label for="login-password">Password:</label>
+          <input type="password" id="login-password" name="login-password" required />
+        </div>
+        <div class="form-group">
+          <button type="submit">Log In</button>
+          <button id="login-back-Button" type="button">Back</button>
+        </div>
+        <div class="form-group">
+          <p>Don't have an account? <a id="signup-link" href="#sign-up">Sign Up</a></p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="sectionAbout">
+    <div class="about-container">
+      <h2>About UniHub</h2>
+      <p>Welcome to UniHub, your ultimate destination for connecting with like-minded individuals and discovering clubs that resonate with your interests! Our platform is designed to foster community engagement and provide a space where students can come together, share ideas, and participate in activities that inspire them.</p>
+      <p>At UniHub, we believe that everyone should have the opportunity to explore their passions and make lasting connections. Whether you're looking to join a club, start a new project, or simply meet new friends, we are here to support you on your journey. Our dedicated team is committed to creating a vibrant and inclusive environment where every voice is heard and valued.</p>
+      <h3>Our Mission</h3>
+      <p>Our mission is to empower students by providing them with the resources and opportunities to engage in meaningful extracurricular activities. We strive to build a community that encourages collaboration, creativity, and personal growth.</p>
+      <h3>Get Involved</h3>
+      <p>Join us today and become a part of the UniHub family! Explore our clubs, participate in events, and make the most out of your university experience. Together, we can create a supportive and dynamic community that inspires everyone to reach their full potential.</p>
+      <h3>Contact Us</h3>
+      <p>If you have any questions or would like to learn more about UniHub, feel free to reach out to us through our <span id="contactRedirectFromAbout">Contact</span> page. We would love to hear from you!</p>
+    </div>
+  </div>
+
+  <div id="sectionSignUp">
+    <div class="signup-container">
+      <h3>Sign Up</h3>
+      <form id="signupForm">
+        <div class="form-group">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="form-group">
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" required />
+        </div>
+        <div class="form-group">
+          <label for="mobile">Mobile No:</label>
+          <input type="tel" id="mobile" name="mobile" required />
+        </div>
+        <div class="form-group">
+          <label for="enrollmentNo">Enrollment No:</label>
+          <input type="text" id="enrollmentNo" name="enrollmentNo" required />
+        </div>
+        <div class="form-group">
+          <label for="class">Class:</label>
+          <select id="class" name="class" required>
+            <option value="">Select Class</option>
+            <option value="First Year">First Year</option>
+            <option value="Second Year">Second Year</option>
+            <option value="Third Year">Third Year</option>
+            <option value="Fourth Year">Fourth Year</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="branch">Branch:</label>
+          <select id="branch" name="branch" required>
+            <option value="">Select branch</option>
+            <option value="CSE">CSE</option>
+            <option value="IT">IT</option>
+            <option value="Mechanical">Mechanical</option>
+            <option value="AeroSpace">AeroSpace</option>
+            <option value="ENTC">ENTC</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <button type="submit" id="signupSubmit">Submit</button>
+          <button id="signup-back-Button" class="signup-back-Button" type="button">Back</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="sectionContact">
+    <div class="contact-container">
+      <h2 class="contact-title">Contact Us</h2>
+      <p class="contact-description">If you have any questions, suggestions, or feedback, feel free to reach out to us using our social media handles below. We would love to hear from you!</p>
+      <div class="social-media-handles-container">
+        <a href="https://www.instagram.com/only_sarvesh_/" target="_blank"><i class="fa-brands fa-instagram social-icon"></i></a>
+        <i class="fa-solid fa-envelope social-icon" id="help_mail"></i>
+        <a href="https://www.facebook.com/sarvesh.mohite.984" target="_blank"><i class="fa-brands fa-facebook social-icon"></i></a>
+        <a href="https://www.linkedin.com/in/sarveshm20/" target="_blank"><i class="fa-brands fa-linkedin social-icon"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div id="sectionClubs">
+    <div class="main-clubs-heading">
+      <h1>Clubs</h1>
+      <p>At MIT ADT University</p>
+    </div>
+    <div class="clubs-cards-container">
+      <div class="club-card">
+        <a href="./geeks.html">
+          <div>
+            <div class="club-card-image-container gfg"></div>
+            <h1 class="club-name">Geeks For Geeks</h1>
+          </div>
+        </a>
+      </div>
+      <div class="club-card">
+        <a href="./code_chef.html">
+          <div>
+            <div class="club-card-image-container codechef"></div>
+            <h1 class="club-name">Code Chef</h1>
+          </div>
+        </a>
+      </div>
+      <div class="club-card">
+        <a href="./GDSC.html">
+          <div>
+            <div class="club-card-image-container gdsc"></div>
+            <h1 class="club-name">GDSC</h1>
+          </div>
+        </a>
+      </div>
+      <div class="club-card">
+        <a href="./adventure_club.html">
+          <div>
+            <div class="club-card-image-container adventureClub"></div>
+            <h1 class="club-name">MIT Adventure Club</h1>
+          </div>
+        </a>
+      </div>
+      <div class="club-card">
+        <a href="./cloud_computing.html">
+          <div>
+            <div class="club-card-image-container cloudcomputingClub"></div>
+            <h1 class="club-name">Cloud Computing Club</h1>
+          </div>
+        </a>
+      </div>
+      <div class="club-card">
+        <a href="./IIC.html">
+          <div>
+            <div class="club-card-image-container IICclub"></div>
+            <h1 class="club-name">IIC Club</h1>
+          </div>
+        </a>
+      </div>
+      <div class="club-card">
+        <a href="./ercms.html">
+          <div>
+            <div class="club-card-image-container ErcmsClub"></div>
+            <h1 class="club-name">ERCMS</h1>
+          </div>
+        </a>
+      </div>
+      <div class="club-card">
+        <a href="./mlc.html">
+          <div>
+            <div class="club-card-image-container MlscClub"></div>
+            <h1 class="club-name">MLSC</h1>
+          </div>
+        </a>
+      </div>
+      <div class="club-card">
+        <a href="./cyber_shakti.html">
+          <div>
+            <div class="club-card-image-container cyberShakti"></div>
+            <h1 class="club-name">Cyber Shakti</h1>
+          </div>
+        </a>
+      </div>
+      <div class="club-card">
+        <a href="./cbc.html">
+          <div>
+            <div class="club-card-image-container MITCBCclub"></div>
+            <h1 class="club-name">MIT CBC</h1>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="unihub-home.js"></script>
+  <script src="contact_us_mail_prompt.js"></script>
+
+  <script>
+    let isLoggedIn = false; // Track login state
+    let navsignUPBTN = document.getElementById("nav-signup");
+    let navlogINBTN = document.getElementById("nav-login");
+    let navprofileMENU = document.getElementById("profileMenu");
+    function hideAllSections() {
+      const sections = [
+        "sectionHome",
+        "sectionAbout",
+        "sectionClubs",
+        "sectionContact",
+        "sectionSignUp",
+        "sectionLogIn",
+      ];
+      sections.forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.style.display = "none";
+      });
+    }
+
+    function showSection(id) {
+      hideAllSections();
+      const el = document.getElementById(id);
+      if (el) el.style.display = "block";
+    }
+
+    // Show Home on page load
+    showSection("sectionHome");
+
+    // Navigation handlers
+    document.getElementById("nav-home").addEventListener("click", (e) => {
+      e.preventDefault();
+      showSection("sectionHome");
+    });
+    document.getElementById("nav-about").addEventListener("click", (e) => {
+      e.preventDefault();
+      showSection("sectionAbout");
+    });
+    document.getElementById("nav-contact").addEventListener("click", (e) => {
+      e.preventDefault();
+      showSection("sectionContact");
+    });
+
+    // Clubs nav click with login check
+    document.getElementById("nav-clubs").addEventListener("click", (e) => {
+      e.preventDefault();
+      if (!isLoggedIn) {
+        alert("Please log in to access the Clubs section.");
+        showSection("sectionLogIn");
+      } else {
+        showSection("sectionClubs");
+      }
+    });
+
+    // Auth buttons
+    document.getElementById("nav-signup").addEventListener("click", () => showSection("sectionSignUp"));
+    document.getElementById("nav-login").addEventListener("click", () => showSection("sectionLogIn"));
+
+    // Home page buttons
+    const homeSignupBtn = document.getElementById("home-page-signup");
+    if (homeSignupBtn) homeSignupBtn.addEventListener("click", () => showSection("sectionSignUp"));
+
+    const homeLoginBtn = document.getElementById("home-page-login");
+    if (homeLoginBtn) homeLoginBtn.addEventListener("click", () => showSection("sectionLogIn"));
+
+    // Back buttons
+    const signupBackBtn = document.getElementById("signup-back-Button");
+    if (signupBackBtn) signupBackBtn.addEventListener("click", () => showSection("sectionHome"));
+
+    const loginBackBtn = document.getElementById("login-back-Button");
+    if (loginBackBtn) loginBackBtn.addEventListener("click", () => showSection("sectionHome"));
+
+    // Signup form handler
+    const signupForm = document.getElementById("signupForm");
+    if (signupForm) {
+      signupForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        const data = {
+          name: document.getElementById("name").value,
+          email: document.getElementById("email").value,
+          password: document.getElementById("password").value,
+          mobile: document.getElementById("mobile").value,
+          enrollmentNo: document.getElementById("enrollmentNo").value,
+          sclass: document.getElementById("class").value,
+          branch: document.getElementById("branch").value,
+        };
+
+        try {
+          const response = await fetch("http://localhost:5000/api/users/register", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(data),
+          });
+
+          const result = await response.json();
+          alert(result.message || result.error);
+
+          if (response.ok) {
+            signupForm.reset();
+            showSection("sectionLogIn"); // Redirect to login on successful signup
+          }
+        } catch (error) {
+          alert("Server error. Please try again later.");
+          console.error("Signup error:", error);
+        }
+      });
+    }
+
+    // Login form handler
+    const loginForm = document.getElementById("loginForm");
+    if (loginForm) {
+      loginForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        const credentials = {
+          email: document.getElementById("login-email").value,
+          password: document.getElementById("login-password").value,
+        };
+
+        try {
+          const response = await fetch("http://localhost:5000/api/users/login", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(credentials),
+          });
+
+          const result = await response.json();
+
+          if (response.ok) {
+  alert(result.message || "Login successful!");
+  isLoggedIn = true;
+  showSection("sectionHome");
+    navlogINBTN.style.display = "none";
+    navsignUPBTN.style.display = "none";
+    navprofileMENU.style.display = "block";
+}
+ else {
+            alert(result.error || "Invalid email or password.");
+          }
+        } catch (error) {
+          alert("Server error. Please try again later.");
+          console.error("Login error:", error);
+        }
+      });
+    }
+    // Toggle dropdown on profile icon click
+const profileBtn = document.getElementById("profileBtn");
+const logoutDropdown = document.getElementById("logoutDropdown");
+
+profileBtn.addEventListener("click", () => {
+  logoutDropdown.style.display = logoutDropdown.style.display === "block" ? "none" : "block";
+});
+
+// Logout behavior
+logoutDropdown.addEventListener("click", () => {
+  isLoggedIn = false;
+  navlogINBTN.style.display = "block";
+  navsignUPBTN.style.display = "block";
+  navprofileMENU.style.display = "none";
+  logoutDropdown.style.display = "none";
+  showSection("sectionHome");
+});
+// Hide dropdown when clicking outside
+document.addEventListener("click", function (event) {
+  if (!profileBtn.contains(event.target) && !logoutDropdown.contains(event.target)) {
+    logoutDropdown.style.display = "none";
+  }
+});
+// View Profile button click handler
+document.getElementById("viewProfileBtn").addEventListener("click", async () => {
+  const email = localStorage.getItem("userEmail");
+  if (!email) {
+    alert("Login required to view profile.");
+    return;
+  }
+
+  try {
+    const response = await fetch(`http://localhost:5000/api/users/profile?email=${encodeURIComponent(email)}`);
+    const data = await response.json();
+
+    if (response.ok) {
+      document.getElementById("profileName").textContent = data.name;
+      document.getElementById("profileEmail").textContent = data.email;
+      document.getElementById("profileMobile").textContent = data.mobile;
+      document.getElementById("profileEnroll").textContent = data.enrollmentNo;
+      document.getElementById("profileClass").textContent = data.sclass;
+      document.getElementById("profileBranch").textContent = data.branch;
+
+      document.getElementById("profileModal").style.display = "block";
+      logoutDropdown.style.display = "none";
+    } else {
+      alert(data.error || "Failed to fetch profile.");
+    }
+  } catch (error) {
+    alert("Server error.");
+    console.error("Profile fetch error:", error);
+  }
+});
+
+  </script>
+ 
+</div>
+<div id="profileModal" style="
+  display: none;
+  position: fixed;
+  top: 25%;
+  left: 85%;
+  transform: translate(-50%, -20%);
+  background: white;
+  border: 1px solid #ccc;
+  padding: 20px;
+  z-index: 1000;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  border-radius: 8px;
+  min-width: 250px;
+">
+  <h3>User Profile</h3>
+  <p><strong>Name:</strong> <span id="profileName"></span></p>
+  <p><strong>Email:</strong> <span id="profileEmail"></span></p>
+  <p><strong>Mobile:</strong> <span id="profileMobile"></span></p>
+  <p><strong>Enrollment No:</strong> <span id="profileEnroll"></span></p>
+  <p><strong>Class:</strong> <span id="profileClass"></span></p>
+  <p><strong>Branch:</strong> <span id="profileBranch"></span></p>
+  <button onclick="document.getElementById('profileModal').style.display='none'">Close</button>
+</div>
+</body>
+</html>
